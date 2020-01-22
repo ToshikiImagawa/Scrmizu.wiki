@@ -8,7 +8,7 @@ Scrmizu とは、 `UnityEngin.UI.ScrollRect` を拡張し以下の機能を提�
 - Nested Scroll View : 入れ子になったスクロール表示の表現を実現します。
 - Paged Scroll View : 一定の間隔でスクロールが収束するページ表現を実現します。
 
-「Infinite Scroll View」 以外は、ほとんど API を利用することなく Unity Editor の操作で利用が可能です。
+「Infinite Scroll View」 以外は、Unity Editor の操作のみで利用できます。
 
 # サポート対象
 - Unity 2018.x 以降
