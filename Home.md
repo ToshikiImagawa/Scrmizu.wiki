@@ -21,4 +21,4 @@ Scrmizu とは、 `UnityEngin.UI.ScrollRect` を拡張し以下の機能を提�
 
 # インストール方法
 1. Scrmizu.unitypackage を[リリース](https://github.com/ToshikiImagawa/Variable-infinite-scroll/releases)からダウンロードしてください
-2. Assets または Packages 直下に Scrmizu.unitypackage にインポートして下さい。
+2. Assets または Packages 直下に Scrmizu.unitypackage にインポートして下さい
